@@ -15,12 +15,12 @@ https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8
 https://jmp2.uk/rok-e35e1503bdf85e0fbb406b4663137473.m3u8
 #EXTINF:-1 tvg-id="GospelTruthTV" group-title="Christian channels",Gospel Truth TV
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8
+#EXTM3U
 #EXTINF:-1 tvg-id="TraceGospel" group-title="Christian channels",Trace Gospel
 https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="TraceGospelNigeriaandEastAfrica" group-title="Christian channels",Trace Gospel Nigeria and East Africa
+#EXTM3U
+#EXTINF:-1 tvg-id="TraceGospel" group-title="Christian channels",Trace Gospel Nigeria and East Africa
 https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="Daystar" group-title="Christian channels",Daystar TV
-https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-id="ElevationChurch" group-title="Christian channels",Elevation Church
 https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCEarth" group-title="Entertainment channels",BBC Earth
