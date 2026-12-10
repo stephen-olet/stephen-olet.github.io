@@ -48,15 +48,15 @@ https://jmp2.uk/rok-d93912b4b21158fd95af2ceb8979c586.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="TraceGospel.fr" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Nigeria and East Africa
+#EXTINF:-1 tvg-id="Trace Gospel NigeriaandEastAfrica.fr" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Nigeria and East Africa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="TraceGospel.fr" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Southern Africa
+#EXTINF:-1 tvg-id="TraceGospelSouthernAfrica" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Southern Africa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCEarth" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/BBC_Earth_logo.png/200px-BBC_Earth_logo.png" group-title="Entertainment channels",BBC Earth UK/international
+#EXTINF:-1 tvg-id="BBCEarth" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/BBC_Earth_logo.png/200px-BBC_Earth_logo.png" group-title="Entertainment channels",BBC Earth English
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 
