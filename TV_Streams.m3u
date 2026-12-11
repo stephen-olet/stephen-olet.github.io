@@ -1,209 +1,129 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
 
-#EXTINF:-1 tvg-id="CBNFamily" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/CBN_logo.svg/960px-CBN_logo.svg.png" group-title="Christian channels",CBN Family
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://fastly.live.brightcove.com/6380399588112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk5NTg4MTEyIn0.LYfIeObmX4AEStY_xCnPZwMJHXgOAPFMTKfztq-9F8U/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="CBNNewsChannel" tvg-logo="https://www.cbn.com/giving/general/7Ci/newcbnnews/images/cbnnews-logo-blue.png" group-title="Christian channels",CBN News Channel
+#EXTINF:-1 tvg-id="CBNNewsChannel" group-title="Christian channels",CBN News Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-id="FaithAfrica" tvg-logo="https://africa.myfaith.tv/wp-content/uploads/2021/09/cropped-FAITH-AFRICA-LOGO-1.png" group-title="Christian channels",Faith Africa
+#EXTINF:-1 tvg-id="FaithAfrica" group-title="Christian channels",Faith Africa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FaithUS" tvg-logo="https://africa.myfaith.tv/wp-content/uploads/2021/09/cropped-FAITH-AFRICA-LOGO-1.png" group-title="Christian channels",Faith US
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FaithUK" tvg-logo="https://africa.myfaith.tv/wp-content/uploads/2021/09/cropped-FAITH-AFRICA-LOGO-1.png" group-title="Christian channels",Faith UK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TBN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/TBN_logo_2015.jpg/320px-TBN_logo_2015.jpg" group-title="Christian channels",TBN
+#EXTINF:-1 tvg-id="TBN" group-title="Christian channels",TBN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="JoelOsteen" tvg-logo="https://www.joelosteen.com/assets/images/logo.png" group-title="Christian channels",Joel Osteen Network
+#EXTINF:-1 tvg-id="JoelOsteen" group-title="Christian channels",Joel Osteen Network
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://jmp2.uk/rok-e35e1503bdf85e0fbb406b4663137473.m3u8
 
-#EXTINF:-1 tvg-id="GospelTruthTV" tvg-logo="https://gospeltruth.tv/wp-content/uploads/2021/03/cropped-GT-Logo-1.png" group-title="Christian channels",Gospel Truth TV
+#EXTINF:-1 tvg-id="GospelTruthTV" group-title="Christian channels",Gospel Truth TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8
 
-#EXTINF:-1 tvg-id="ElevationChurch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Elevation_Church_logo.svg/320px-Elevation_Church_logo.svg.png" group-title="Christian channels",Elevation Church
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PureFlix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Pure_Flix_logo.png/300px-Pure_Flix_logo.png" group-title="Christian channels",Pure Flix TV
+#EXTINF:-1 tvg-id="PureFlix" group-title="Christian channels",Pure Flix TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://s10host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s10host5.localnow.api.cms.amdvids.com&ads.playbackid=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n4=content_name&ads.v4=Pure%20Flix%20TV&ads.n21=channel_ext_id&ads.v21=&ads.n22=us_privacy&ads.v22=1YNY&ads.n23=device_model&ads.v23=&ads.n24=ifa_type&ads.v24=&ads.n25=app_version&ads.v25=0.0.0&ads.n26=content_producer_name&ads.v26=GAC%20Media%20LLC&ads.n27=pos&ads.v27=midroll&ads.n28=channel_name&ads.v28=Pure%20Flix%20TV&ads.n29=ua&ads.v29=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n30=channel_company_id&ads.v30=AMDP500566&ads.n31=w&ads.v31=1920&ads.n32=network_name&ads.v32=pure-flix-tv&ads.n33=url&ads.v33=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n34=channel_id&ads.v34=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n35=device_make&ads.v35=&ads.n36=gpp_sid&ads.v36=&ads.n37=app_name&ads.v37=&ads.n38=app_bundle&ads.v38=&ads.n39=content_custom_1_param&ads.v39=8CA12BB0-5B8F-4696-9B09-42C1D0D4F366&ads.n40=device_type&ads.v40=&ads.n41=cust_devicename&ads.v41=desktop_web&ads.n42=content_livestream&ads.v42=1&ads.n43=did&ads.v43=&ads.n44=channel_title&ads.v44=Pure%20Flix%20TV&ads.n45=content_type&ads.v45=channel&ads.n46=content_custom_3_param&ads.v46=channel&ads.n47=content_provider&ads.v47=pure-flix-tv&ads.n48=channel_corp&ads.v48=GAC%20Media%20LLC&ads.n49=channel_brand_id&ads.v49=AMDB013674&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=app_store_url&ads.v51=&ads.n52=content_custom_2_param&ads.v52=AMDB013674&ads.n53=h&ads.v53=1080&ads.n54=channel_genre&ads.v54=Family%2CFaith&ads.n55=dnt&ads.v55=&ads.n56=gpp&ads.v56=&ads.n57=ip&ads.v57=185.217.168.164&ads.n58=channel_language&ads.v58=en
 
-#EXTINF:-1 tvg-id="Dove" tvg-logo="https://hu.kingofsat.net/jpg/dove-ng.jpg" group-title="Christian channels",Dove
+#EXTINF:-1 tvg-id="Dove" group-title="Christian channels",Dove
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://jmp2.uk/rok-d93912b4b21158fd95af2ceb8979c586.m3u8
 
-#EXTINF:-1 tvg-id="TraceGospel.fr" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="Trace Gospel NigeriaandEastAfrica.fr" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Nigeria and East Africa
+#EXTINF:-1 tvg-id="Trace Gospel NigeriaandEastAfrica.fr" group-title="Christian channels",Trace Gospel Nigeria and East Africa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 
-#EXTINF:-1 tvg-id="TraceGospelSouthernAfrica" tvg-logo="https://i.imgur.com/8Q9Z9ZK.png" group-title="Christian channels",Trace Gospel Southern Africa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCEarth" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/BBC_Earth_logo.png/200px-BBC_Earth_logo.png" group-title="Entertainment channels",BBC Earth English
+#EXTINF:-1 tvg-id="BBCEarth" group-title="Entertainment channels",BBC Earth English
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ChinaTravel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/China_Travel_Channel_logo.png/200px-China_Travel_Channel_logo.png" group-title="Entertainment channels",China Travel
+#EXTINF:-1 tvg-id="ChinaTravel" group-title="Entertainment channels",China Travel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 
-#EXTINF:-1 tvg-id="TheExplorers" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png" group-title="Entertainment channels",The Explorers
+#EXTINF:-1 tvg-id="TheExplorers" group-title="Entertainment channels",The Explorers
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 
-#EXTINF:-1 tvg-id="TinyHouseNation" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/Tiny_House_Nation_logo.png/250px-Tiny_House_Nation_logo.png" group-title="Entertainment channels",Tiny House Nation
+#EXTINF:-1 tvg-id="TinyHouseNation" group-title="Entertainment channels",Tiny House Nation
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HomesUnderHammer" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Homes_Under_the_Hammer_logo.png/250px-Homes_Under_the_Hammer_logo.png" group-title="Entertainment channels",Homes Under Hammer
+#EXTINF:-1 tvg-id="HomesUnderHammer" group-title="Entertainment channels",Homes Under Hammer
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Tastemade" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Tastemade_logo.svg/320px-Tastemade_logo.svg.png" group-title="Entertainment channels",Tastemade
+#EXTINF:-1 tvg-id="Tastemade" group-title="Entertainment channels",Tastemade
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
 
-#EXTINF:-1 tvg-id="WildPlanet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/1024px-National_Geographic_Wild_logo.svg.png" group-title="Entertainment channels",Wild Planet
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
-
-#EXTINF:-1 tvg-id="NatureTime" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Entertainment channels",NatureTime
+#EXTINF:-1 tvg-id="NatureTime" group-title="Entertainment channels",NatureTime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PBSKidsEast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/12/PBSKIDSSprout.png" group-title="Cartoon channels",PBS Kids Eastern/Central
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-
-#EXTINF:-1 tvg-id="PBSKidsPacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/12/PBSKIDSSprout.png" group-title="Cartoon channels",PBS Kids Pacific
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
-
-#EXTINF:-1 tvg-id="PBSKidsMountain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/12/PBSKIDSSprout.png" group-title="Cartoon channels",PBS Kids Mountain
+#EXTINF:-1 tvg-id="PBSKidsMountain" group-title="Cartoon channels",PBS Kids Mountain
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
 
-#EXTINF:-1 tvg-id="MoonbugKids" tvg-logo="https://vectorseek.com/wp-content/uploads/2023/05/Moonbug-Kids-Logo-Vector.jpg" group-title="Cartoon channels",Moonbug Kids
+#EXTINF:-1 tvg-id="MoonbugKids" group-title="Cartoon channels",Moonbug Kids
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AkiliKids" tvg-logo="https://companieslogo.com/img/orig/akili-8f5f5a6b.png" group-title="Cartoon channels",Akili Kids!
+#EXTINF:-1 tvg-id="AkiliKids" group-title="Cartoon channels",Akili Kids!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeera" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Al_Jazeera_English_logo.svg/320px-Al_Jazeera_English_logo.svg.png" group-title="News channels",Al Jazeera
+#EXTINF:-1 tvg-id="AlJazeera" group-title="News channels",Al Jazeera
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 
-#EXTINF:-1 tvg-id="Africa24" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png" group-title="News channels",Africa 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
-
-#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/CGTN.png/320px-CGTN.png" group-title="News channels",CGTN
+#EXTINF:-1 tvg-id="CGTN" group-title="News channels",CGTN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 
-#EXTINF:-1 tvg-id="CGTNDocumentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/CGTN.png/320px-CGTN.png" group-title="News channels",CGTN Documentary
+#EXTINF:-1 tvg-id="CGTNDocumentary" group-title="News channels",CGTN Documentary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 
-#EXTINF:-1 tvg-id="TRTWorld" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TRT_World_logo.svg/320px-TRT_World_logo.svg.png" group-title="News channels",TRT World
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
-
-#EXTINF:-1 tvg-id="RTNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/RT_logo.svg/200px-RT_logo.svg.png" group-title="News channels",RT News
+#EXTINF:-1 tvg-id="RTNews" group-title="News channels",RT News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 
-#EXTINF:-1 tvg-id="RTDocumentaryEnglish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/RT_logo.svg/200px-RT_logo.svg.png" group-title="News channels",RT Documentary English
+#EXTINF:-1 tvg-id="RTDocumentaryEnglish" group-title="News channels",RT Documentary English
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Reuters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Reuters_logo_2024.svg/320px-Reuters_logo_2024.svg.png" group-title="News channels",Reuters
+#EXTINF:-1 tvg-id="Reuters" group-title="News channels",Reuters
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DWEnglish" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/DW_Logo_2012.png/320px-DW_Logo_2012.png" group-title="News channels",DW English
+#EXTINF:-1 tvg-id="DWEnglish" group-title="News channels",DW English
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-id="CNNInternational" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/CNN_International_logo.svg/320px-CNN_International_logo.svg.png" group-title="News channels",CNN International
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCNews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/BBC_News_HD_Logo.svg/200px-BBC_News_HD_Logo.svg.png" group-title="News channels",BBC News
+#EXTINF:-1 tvg-id="BBCNews" group-title="News channels",BBC News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 
-#EXTINF:-1 tvg-id="BloombergTVEurope" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bloomberg_logo.svg/320px-Bloomberg_logo.svg.png" group-title="Business",Bloomberg Television (Europe)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://bloomberg.com/media-manifest/streams/eu.m3u8
-
-#EXTINF:-1 tvg-id="BloombergTVUS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bloomberg_logo.svg/320px-Bloomberg_logo.svg.png" group-title="Business",Bloomberg Television (US)
+#EXTINF:-1 tvg-id="BloombergTVUS" group-title="Business",Bloomberg Television (US)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://bloomberg.com/media-manifest/streams/us.m3u8
 
-#EXTINF:-1 tvg-id="YahooFinance" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Yahoo%21_Finance_logo.svg/512px-Yahoo%21_Finance_logo.svg.png" group-title="Business",Yahoo! Finance
+#EXTINF:-1 tvg-id="YahooFinance" group-title="Business",Yahoo! Finance
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CGTNGlobalBiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/CGTN.png/320px-CGTN.png" group-title="Business",CGTN Global Biz
+#EXTINF:-1 tvg-id="CGTNGlobalBiz" group-title="Business",CGTN Global Biz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 
-#EXTINF:-1 tvg-id="CNBCUK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/CNBC_logo.svg/320px-CNBC_logo.svg.png" group-title="Business",CNBC UK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TennisPlus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/704e7af1-90a0-4ad4-94de-af2559c19fa6/1_Tennis_Plus_Logo__Dark_Mode__1500x1000px.png" group-title="Sports channels",Tennis+
+#EXTINF:-1 tvg-id="TennisPlus" group-title="Sports channels",Tennis+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://jmp2.uk/plex-697140a85d851f5e69414688-6761f91555e174e95ccc4e4c.m3u8
 
-#EXTINF:-1 tvg-id="GoalTV" tvg-logo="https://logodix.com/logo/1992353.png" group-title="Sports channels",Goal TV
+#EXTINF:-1 tvg-id="GoalTV" group-title="Sports channels",Goal TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 
-#EXTINF:-1 tvg-id="RacerSelect" tvg-logo="https://logopngsvg.com/wp-content/uploads/2025/01/racer-logo.png" group-title="Sports channels",Racer Select
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GolfPass" tvg-logo="https://images.pluto.tv/channels/65493029ab052400089e9d2f/colorLogoPNG_1766432879705.png" group-title="Sports channels",GolfPass
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://jmp2.uk/plu-65493029ab052400089e9d2f.m3u8
-
-#EXTINF:-1 tvg-id="CricketGold" tvg-logo="https://www.pngall.com/wp-content/uploads/15/Gold-Cricket-Ball-PNG-Image.png" group-title="Sports channels",Cricket Gold
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://jmp2.uk/plex-697140a85d851f5e69414688-65e0c8c6d899afe817b9d224.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sports channels",beIN Sports Xtra
+#EXTINF:-1 tvg-id="beINSportsXtra" group-title="Sports channels",beIN Sports Xtra
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sports channels",beIN Sports 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sports channels",beIN Sports 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png" group-title="Sports channels",beIN Sports 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://27.124.71.27/beIN_Sports_3/index.m3u8
